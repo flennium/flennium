@@ -6,7 +6,6 @@
 
 I build Minecraft plugins, server-management tools, backend systems, and the occasional idea that keeps me coding at 3 AM.
 
-[![GitHub](https://img.shields.io/badge/GitHub-flennium-181717?style=for-the-badge\&logo=github)](https://github.com/flennium)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:abderahmanmk05@gmail.com)
 
 </div>
