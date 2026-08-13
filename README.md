@@ -33,11 +33,11 @@ A modern desktop application for running and managing local Minecraft developmen
 
 ---
 
-### ✨ [LightKillEffects](https://github.com/flennium/LightKillEffects)
+### 🏁 [FoliaRace](https://github.com/flennium/FoliaRace)
 
-A lightweight Paper plugin with configurable kill effects, previews, favorites, player statistics, permissions, and multiple storage options.
+A runtime race detector for Folia plugins that finds unsafe ownership, async access, and scheduler usage before they reach production.
 
-`Java` `Paper` `SQLite` `YAML`
+`Java` `Folia` `Gradle` `JUnit`
 
 ---
 
