@@ -14,15 +14,17 @@ I build Minecraft plugins, server-management tools, backend systems, and the occ
 
 ## About Me
 
-* 🔭 Currently building **ServerLab MC** and improving my Minecraft plugins
-* 🧩 Interested in Minecraft server software, backend systems, and developer tools
-* 👯 Open to collaborating on creative Minecraft and web projects
-* 🌱 Currently improving my software architecture, UI design, and code quality
-* 💬 Ask me about Java, Paper, Velocity, Redis, databases, Flutter, or backend development
-* ⚡ I do not always write bugs. Sometimes I document them first.
+> Developer focused on **Minecraft infrastructure, backend systems, and tools that are actually useful.**
+
+```text
+🔭  Building       ServerLab MC + cool web projects
+⚙️  Working with   Java · Paper · Velocity · Redis etc.
+🧩  Interested in  Backend systems · Dev tools · Web
+🌱  Improving      Architecture · UI/UX · Code quality
+🤝  Open to        Minecraft & web collaborations
+```
 
 ---
-
 
 ## Technologies
 
@@ -55,15 +57,6 @@ I build Minecraft plugins, server-management tools, backend systems, and the occ
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square\&logo=cloudflare\&logoColor=white)
 
 ---
-
-## Current Focus
-
-```text
-Building polished Minecraft tools
-Improving project documentation
-Learning better software architecture
-Creating projects people can actually use
-```
 
 ## Support My Work
 
