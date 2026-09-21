@@ -23,39 +23,6 @@ I build Minecraft plugins, server-management tools, backend systems, and the occ
 
 ---
 
-## Featured Projects
-
-### 🖥️ [ServerLab MC](https://github.com/flennium/ServerLab-MC)
-
-A modern desktop application for running and managing local Minecraft development servers.
-
-`Electron` `React` `JavaScript` `Minecraft`
-
----
-
-### 🏁 [FoliaRace](https://github.com/flennium/FoliaRace)
-
-A runtime race detector for Folia plugins that finds unsafe ownership, async access, and scheduler usage before they reach production.
-
-`Java` `Folia` `Gradle` `JUnit`
-
----
-
-### 🛡️ [LightStaff](https://github.com/flennium/LightStaff)
-
-A moderation toolkit for Minecraft servers featuring staff mode, vanish, freeze, player inspection, teleportation, and anti-abuse protections.
-
-`Java` `Paper` `Minecraft`
-
----
-
-### 💀 [LightDeathMessages](https://github.com/flennium/LightDeathMessages)
-
-A customizable death-message plugin designed to give Minecraft servers more polished and configurable player feedback.
-
-`Java` `Paper` `Configuration`
-
----
 
 ## Technologies
 
