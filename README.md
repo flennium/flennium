@@ -5,7 +5,7 @@
 ```console
 $ git log -1
 
-Author: Abderrahmane (flennium)
+Author: abderrahmane (flennium)
 Date:   3:00 AM, again
 
     fix: one last thing before bed (this was not the last thing)
