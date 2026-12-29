@@ -1,75 +1,40 @@
-<div align="center">
-
 # Hey, I'm Abderrahmane 👋
 
-### Minecraft Developer · Backend Developer · Open-Source Builder
+**Full stack developer.** I build useful things, and now and then an idea keeps me coding at 3 AM.
 
-I build Minecraft plugins, server-management tools, backend systems, and the occasional idea that keeps me coding at 3 AM.
+```console
+$ git log -1
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:abderahmanmk05@gmail.com)
+Author: Abderrahmane (flennium)
+Date:   3:00 AM, again
 
-</div>
-
----
-
-## About Me
-
-> Developer focused on **Minecraft infrastructure, backend systems, and tools that are actually useful.**
-
-```text
-🔭  Building       ServerLab MC + cool web projects
-⚙️  Working with   Java · Paper · Velocity · Redis etc.
-🧩  Interested in  Backend systems · Dev tools · Web
-🌱  Improving      Architecture · UI/UX · Code quality
-🤝  Open to        Minecraft & web collaborations
+    fix: one last thing before bed (this was not the last thing)
 ```
 
----
+[![Email me](https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abderahmanmk05@gmail.com)
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on_Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/flennium)
 
-## Technologies
+## What I work with
 
-### Main Stack
+| | |
+| :-- | :-- |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Dart](https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=40C4FF) ![PHP](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=9A9DDB) |
+| **Minecraft** | ![Paper](https://img.shields.io/badge/Paper-161B22?style=flat-square) ![Velocity](https://img.shields.io/badge/Velocity-161B22?style=flat-square) |
+| **Web** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=6DA55F) ![Express](https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Laravel](https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=FF2D20) |
+| **Apps** | ![Flutter](https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=54C5F8) ![Electron](https://img.shields.io/badge/Electron-161B22?style=flat-square&logo=electron&logoColor=9FEAF9) |
+| **Data** | ![MariaDB](https://img.shields.io/badge/MariaDB-161B22?style=flat-square&logo=mariadb&logoColor=C0765A) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=5B9BD5) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=4EA94B) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438) ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=74B9E8) |
+| **Infrastructure** | ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28) ![Cloudflare](https://img.shields.io/badge/Cloudflare-161B22?style=flat-square&logo=cloudflare&logoColor=F38020) |
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square\&logo=javascript\&logoColor=F7DF1E)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)
+## Support my work
 
-### Frameworks and Tools
-
-![Paper](https://img.shields.io/badge/Paper-Minecraft-222222?style=flat-square)
-![Velocity](https://img.shields.io/badge/Velocity-Proxy-654FF0?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square\&logo=express)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square\&logo=electron\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square\&logo=laravel\&logoColor=white)
-
-### Databases and Infrastructure
-
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square\&logo=mariadb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square\&logo=mongodb\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=flat-square\&logo=redis\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square\&logo=sqlite\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat-square\&logo=firebase)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square\&logo=cloudflare\&logoColor=white)
-
----
-
-## Support My Work
-
-Open-source development takes time. Support helps me continue improving my projects and releasing new tools.
-
-[![Ko-fi](https://img.shields.io/badge/Support_me_on_Ko--fi-FF5E5B?style=for-the-badge\&logo=ko-fi\&logoColor=white)](https://ko-fi.com/flennium)
+If something I've made has been useful to you, [a coffee on Ko-fi](https://ko-fi.com/flennium) helps me keep improving my projects and releasing new tools.
 
 ---
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=flennium\&style=flat-square\&color=555555)
+![Profile views](https://komarev.com/ghpvc/?username=flennium&style=flat-square&color=555555)
 
-**Building useful things, one questionable commit at a time.**
+*Building useful things, one questionable commit at a time.*
 
 </div>
