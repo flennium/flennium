@@ -1,4 +1,4 @@
-# Hey, I'm Abderrahmane 👋
+# Hey, I'm abderrahmane 👋
 
 **Full stack developer.** I build useful things, and now and then an idea keeps me coding at 3 AM.
 
